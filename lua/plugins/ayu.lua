@@ -1,6 +1,6 @@
 return {
 	"Shatur/neovim-ayu",
-	lazy = false,
+	lazy = true,
 	priority = 1000,
 	opts = {
 		mirage = false,
@@ -8,6 +8,6 @@ return {
 	},
 	config = function(_, opts)
 		require("ayu").setup(opts)
-		require("ayu").colorscheme()
+		-- require("ayu").colorscheme()
 	end,
 }
